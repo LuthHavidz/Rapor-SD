@@ -1013,14 +1013,14 @@
       coverLogoDataUrl: '',
       schoolProfile: {
         name: FIXED_SCHOOL_NAME,
-        npsn: '50201234',
+        npsn: '50203654',
         nss: '101230501001',
-        address: 'Jl. Pendidikan No. 1',
-        village: 'Bada',
-        district: 'Dompu',
+        address: 'Jl. Ompu Buncu',
+        village: 'Desa Matua',
+        district: 'Woja',
         city: 'Kabupaten Dompu',
         province: 'Nusa Tenggara Barat',
-        academicYear: '2025/2026',
+        academicYear: '2026/2027',
         principalName: 'Kepala Sekolah, S.Pd., M.Pd.',
         principalNip: '197505102000031005',
         reportDate: 'Dompu, 20 Desember 2025'
@@ -1228,7 +1228,7 @@
       document.getElementById('activeSemesterSelect').value = String(appState.activeSemester || 1);
       document.getElementById('phaseBadge').textContent = 'Fase A • Kelas 2 • Semester ' + appState.activeSemester;
       document.getElementById('topSchoolSubtitle').textContent =
-        'Satuan Pendidikan: ' + FIXED_SCHOOL_NAME + ' • Wali Kelas: ' + waliName + ' • Tahun Pelajaran ' + (appState.schoolProfile.academicYear || '2025/2026');
+        'Satuan Pendidikan: ' + FIXED_SCHOOL_NAME + ' • Tahun Pelajaran ' + (appState.schoolProfile.academicYear || '2025/2026');
 
       renderTopUserControls();
       renderProfileAndStudents();
